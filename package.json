@@ -20,5 +20,18 @@
     "postcss": "^8.4.14",
     "tailwindcss": "^3.1.6",
     "vite": "^3.0.0"
-  }
+  },
+  "description": "![HooBank](https://i.ibb.co/BK1Hn0x/Screenshot-2022-08-08-at-4-05-48-PM.png)",
+  "main": "vite.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adrianhajdin/project_hoobank.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/adrianhajdin/project_hoobank/issues"
+  },
+  "homepage": "https://github.com/adrianhajdin/project_hoobank#readme"
 }
